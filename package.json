@@ -1,7 +1,7 @@
 {
   "name": "xadrez",
   "version": "1.0.0",
-  "description": "um jogo de xadrez feito com fastify + react",
+  "description": "a chess game built with Express + React (SSR)",
   "main": "./dist/src/main.js",
   "author": "PedroLuisBrilhadori",
   "license": "MIT",
